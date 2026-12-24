@@ -1,0 +1,72 @@
+This page is for GMs. For the players' side, see [[Disabling a hazard|Disabling-a-Hazard]].
+
+## When it is triggered
+
+A complex hazard uses its reaction when something triggers it, then rolls initiative. When an encounter starts with a hazard in it, or a hazard joins one that is running, Hazarder asks whether to post that reaction.
+
+![The question whether to post the hazard's reaction](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/trigger-prompt.png)
+
+- **Post reaction** puts it in chat, followed by any other ability its text names.
+- If the reaction calls for a Strike, you choose the target and the Strike is rolled. With **Later**, you get a card with the Strike's buttons instead.
+
+![The Strike a reaction calls for, saved for later](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/strike-later.png)
+
+Once the reaction is posted, you aren't asked again until the hazard is reset. To always post the reaction, or never be asked, see [[Settings]].
+
+## Its turn
+
+When the hazard's turn comes, a turn card appears in chat. Only GMs see it.
+
+![The turn card](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/turn-card.png)
+
+From top to bottom:
+
+- **Actions.** The diamonds show how many actions are left. Click one to spend up to it, or the last spent one to give it back.
+- **Stats.** AC, saves, Hardness, hit points, Broken Threshold (BT), immunities, weaknesses and resistances. **Details** has the description, Stealth, the disable text and the reset. Click **Stats** to fold the block; it stays that way on every card.
+- **The routine**, with buttons for the saves it asks for.
+- **Strikes**, with a button for each attack bonus, damage and critical damage.
+- **What it has rolled this turn.**
+- **Its other abilities.** Click one to read it, or the speech bubble to post it to chat.
+
+In the card's header, the i opens the hazard's sheet and the tools bring the disable tracker to the bottom of the chat.
+
+### Strikes
+
+Click an attack bonus and choose a target. Creatures the hazard has not attacked this turn come first. If you have already targeted a creature yourself, you aren't asked.
+
+![Choosing who the Strike is aimed at](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/aim.png)
+
+The Strike is then listed on the turn card with its result. A hit gets a **Roll damage** button, aimed at that creature, and a tick once the damage is rolled.
+
+### Saves
+
+Target the creatures first, then click a save button. Saves made against the hazard are listed on the turn card with their results. A save from the routine costs one action for each target.
+
+### Counting actions
+
+Strikes, saves from the routine and actions posted to chat are counted for you, also when you use them from the hazard's sheet. Reactions, passive abilities and rerolls cost nothing. When no actions are left, the buttons that need one lock. If you need one anyway, click the last spent diamond to give an action back.
+
+The same diamonds are on the hazard's row in the combat tracker, and you can click them there too.
+
+![The hazard's actions in the combat tracker](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/combat-tracker.png)
+
+### End of the turn
+
+Some routines say that something happens at the end of the hazard's turn. The turn card reminds you, and when you move on to the next turn that ability is posted for you. If you already posted it during the turn, it isn't posted again.
+
+## Without an encounter
+
+Right-click a hazard's token. Two buttons are added on the right:
+
+![The two buttons Hazarder adds to a hazard's token](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/hud.png)
+
+- **The lightning bolt** triggers the hazard and posts its reaction. For a simple trap, that is all you need.
+- **The tools** post the disable tracker, so the party can try to disable the hazard before it goes off.
+
+![A Hidden Pit's reaction, posted from its token](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/pit-reaction.png)
+
+## Damaging a hazard
+
+The tracker follows the hazard's hit points. When damage takes it to its Broken Threshold or to 0, you are asked whether that disables it.
+
+![The question when a hazard is broken](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/broken.png)
