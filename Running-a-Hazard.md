@@ -7,7 +7,10 @@ A complex hazard uses its reaction when something triggers it, then rolls initia
 ![The question whether to post the hazard's reaction](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/trigger-prompt.png)
 
 - **Post reaction** puts it in chat, followed by any other ability its text names.
-- If the reaction calls for a Strike, you choose the target and the Strike is rolled. With **Later**, you get a card with the Strike's buttons instead.
+- If the reaction calls for a Strike, click the creature it targets and the Strike is rolled. If the reaction could use more than one Strike, choose which at the top. With **Later**, you get a card with the Strike's buttons instead.
+- The reaction and its Strike cost none of the hazard's actions.
+
+![Choosing the Strike and the target for a reaction](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/aim-reaction.png)
 
 ![The Strike a reaction calls for, saved for later](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/strike-later.png)
 
@@ -24,7 +27,7 @@ From top to bottom:
 - **Actions.** The diamonds show how many actions are left. Click one to spend up to it, or the last spent one to give it back.
 - **Stats.** AC, saves, Hardness, hit points, Broken Threshold (BT), immunities, weaknesses and resistances. **Details** has the description, Stealth, the disable text and the reset. Click **Stats** to fold the block; it stays that way on every card.
 - **The routine**, with buttons for the saves it asks for.
-- **Strikes**, with a button for each attack bonus, damage and critical damage.
+- **Strikes**, with a button for each attack bonus, damage and critical damage. The highlighted one is [next](#multiple-attack-penalty).
 - **What it has rolled this turn.**
 - **Its other abilities.** Click one to read it, or the speech bubble to post it to chat.
 
@@ -32,11 +35,24 @@ In the card's header, the i opens the hazard's sheet and the tools bring the dis
 
 ### Strikes
 
-Click an attack bonus and choose a target. Creatures the hazard has not attacked this turn come first. If you have already targeted a creature yourself, you aren't asked.
+Click an attack bonus, then click a creature. That targets it and rolls the Strike.
 
 ![Choosing who the Strike is aimed at](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/aim.png)
 
+- Player characters come first, the nearest at the front. Creatures the hazard has already attacked this turn have a tick and come last.
+- Point at a creature to light up its token on the map.
+- The distance is red when the creature is beyond the Strike's reach or range. Many hazards only describe their reach in their text. Then nothing turns red.
+- If you have already targeted a creature yourself, you aren't asked.
+
 The Strike is then listed on the turn card with its result. A hit gets a **Roll damage** button, aimed at that creature, and a tick once the damage is rolled.
+
+### Multiple attack penalty
+
+The attack button that fits the number of Strikes made this turn is highlighted. It starts again at the first one on the hazard's next turn. In the target window that button has an outline, and you can switch to another before you roll.
+
+- Some hazards take no penalty, and say so in their text. The first button then stays highlighted.
+- When the text makes it depend on something, such as attacking the same creature twice, no button is highlighted and you decide.
+- A reaction's Strike doesn't count.
 
 ### Saves
 
