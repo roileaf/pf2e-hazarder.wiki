@@ -33,6 +33,14 @@ From top to bottom:
 
 In the card's header, the i opens the hazard's sheet and the tools bring the disable tracker to the bottom of the chat.
 
+### A shorter card, or none
+
+If that is more than you need, change **Hazard turn card** in the [[Settings]]. The short card has just the actions and Strikes:
+
+![The short turn card](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/turn-card-short.png)
+
+Turned off, no card is posted. Actions are still counted on the hazard's row in the combat tracker, and abilities at the end of its turn are still posted. This needs version 1.2.0 or newer.
+
 ### Strikes
 
 Click an attack bonus, then click a creature. That targets it and rolls the Strike.
@@ -77,7 +85,7 @@ Right-click a hazard's token. Two buttons are added on the right:
 ![The two buttons Hazarder adds to a hazard's token](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/hud.png)
 
 - **The lightning bolt** triggers the hazard and posts its reaction. For a simple trap, that is all you need.
-- **The tools** post the disable tracker, so the party can try to disable the hazard before it goes off.
+- **The tools** post the disable tracker, so the party can try to disable the hazard before it goes off. Click **Show to players** on it.
 
 ![A Hidden Pit's reaction, posted from its token](https://raw.githubusercontent.com/wiki/roileaf/pf2e-hazarder/images/pit-reaction.png)
 

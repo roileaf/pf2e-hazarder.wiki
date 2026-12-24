@@ -1,7 +1,9 @@
-Open **Game Settings**, then **Configure Settings**, and choose **PF2e Hazarder**. All settings are for the whole world and set by the GM, except debug logging.
+Open **Game Settings**, then **Configure Settings**, and choose **PF2e Hazarder**. All settings are for the whole world and set by the GM, except debug logging. The first two need version 1.2.0 or newer.
 
 | Setting | At first | What it does |
 |---|---|---|
+| **Disable tracker** | Keep it to the GM until shown | Who gets the [[disable tracker\|Disabling-a-Hazard]]. **Show players right away** posts it for everyone. With **Only when I post it**, nothing is posted until you click the tools button on the hazard's token or turn card, and then players see it too. |
+| **Hazard turn card** | Full | How much the [turn card](Running-a-Hazard#its-turn) shows. **Short** has the actions and Strikes only. **Off** posts no card. |
 | **Public hazard turn card** | Off | Also posts a short line everyone can see when the hazard's turn starts. |
 | **Skip disabled hazards** | On | Moves past a disabled hazard's turn. |
 | **Remove disabled hazards from combat** | Off | Takes the hazard out of the encounter once every part is disabled. |

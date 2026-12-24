@@ -9,6 +9,12 @@ Change it in the plan and save. The tracker follows and keeps the successes alre
 - The character may lack the proficiency rank. You then get a warning. You can turn this off in [[Settings]].
 - A GM has to be online. If none was, click **Apply to hazard…** on the roll.
 
+**The players don't see the disable tracker.**
+Click **Show to players** on it. To always show it, change **Disable tracker** in the [[Settings]].
+
+**The cards are too long, or I don't want them.**
+Change **Hazard turn card** and **Disable tracker** in the [[Settings]].
+
 **A player gets "Select your token first".**
 They have no token selected and no character assigned to them.
 
